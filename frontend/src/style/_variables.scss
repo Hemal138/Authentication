@@ -1,0 +1,81 @@
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🎨 COLOR SYSTEM (Futuristic + Glass Theme)
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$bg:            #060610;
+$card-bg:       #111122;
+$panel-bg:      rgba(255, 255, 255, 0.032);
+
+$border:        rgba(255, 255, 255, 0.07);
+$border-mid:    rgba(255, 255, 255, 0.13);
+
+// ── primary colors ──
+$purple:        #7c6dfa;
+$purple-light:  #a89cff;
+$purple-soft:   rgba(124, 109, 250, 0.15);
+$purple-glow:   rgba(124, 109, 250, 0.32);
+
+// ── accent colors ──
+$pink:          #f06292;
+$teal:          #26d7c4;
+
+// ── text colors ──
+$text-100:      #f0eeff;
+$text-400:      rgba(240, 238, 255, 0.52);
+$text-600:      rgba(240, 238, 255, 0.28);
+
+// ── state colors ──
+$error:         #f87171;
+$error-bg:      rgba(248, 113, 113, 0.1);
+$error-border:  rgba(248, 113, 113, 0.22);
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 📐 SPACING SYSTEM
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$space-xs: 4px;
+$space-sm: 8px;
+$space-md: 12px;
+$space-lg: 16px;
+$space-xl: 24px;
+$space-2xl: 32px;
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🔲 BORDER RADIUS
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$radius-sm: 8px;
+$radius-md: 12px;
+$radius-lg: 18px;
+$radius-xl: 28px;
+$radius-full: 999px;
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🔤 TYPOGRAPHY
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$font-primary: 'DM Sans', sans-serif;
+$font-heading: 'Syne', sans-serif;
+
+$font-xs: 0.7rem;
+$font-sm: 0.8rem;
+$font-md: 0.9rem;
+$font-lg: 1rem;
+$font-xl: 1.4rem;
+$font-2xl: 2rem;
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🌟 SHADOWS & GLOW
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$shadow-soft: 0 4px 20px rgba(124,109,250,0.15);
+$shadow-glow: 0 0 30px rgba(124,109,250,0.35);
+$shadow-strong: 0 10px 30px rgba(124,109,250,0.4);
+
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+// 🌈 GRADIENTS
+// ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+$gradient-primary: linear-gradient(135deg, $purple, darken($purple, 12%));
+$gradient-accent: linear-gradient(135deg, $purple, $pink);
+$gradient-mix: linear-gradient(100deg, $purple 0%, $pink 55%, $teal 100%);
